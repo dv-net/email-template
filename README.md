@@ -21,4 +21,5 @@ This repository contains a collection of email templates used for user notificat
 - Import the templates into your backend system.
 - Render the templates with user-specific data using a Mustache engine.
 - Send emails through your preferred email service.
+- New letters: follow [AGENTS.md](AGENTS.md). Preview with `yarn preview`.
 
