@@ -150,5 +150,25 @@
       "critical": "Kritisch",
       "undefined": "Unbestimmt"
     }
+  },
+  "aml_refund": {
+    "email": {
+      "title": "Holen Sie Ihre durch AML blockierten Mittel ab",
+      "subject": "Holen Sie Ihre durch AML blockierten Mittel ab"
+    },
+    "title_prefix": "Holen Sie Ihre ",
+    "title_suffix": " zurück, die durch AML blockiert sind",
+    "message_line_1": "Ihre Zahlung über {{usdAmount}} in {{tokenSymbol}} ({{blockchainName}}) wurde durch die AML-Prüfung blockiert",
+    "message_line_2": "und wartet auf eine Rückerstattung",
+    "info_title": "Zahlungsinformationen",
+    "amount_label": "Betrag",
+    "currency_label": "Währung",
+    "date_label": "Datum und Uhrzeit",
+    "hash_label": "Transaktions-Hash",
+    "reason_label": "Grund der Sperrung",
+    "status_label": "Status",
+    "status_value": "Wartet auf Rückerstattung",
+    "refund_button": "Zahlung zurückerstatten",
+    "storage_note": "Die Mittel werden {{storageDays}} Tage aufbewahrt, noch {{daysLeft}} Tage für die Rückerstattung"
   }
 }

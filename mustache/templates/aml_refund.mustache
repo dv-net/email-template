@@ -1,0 +1,230 @@
+{{> head}}
+<body style="margin: 0; padding: 0; min-width: 100%; background-color: #F7F9FB">
+    <!--[if (gte mso 9)|(IE)]>
+    <style>body { background-color: #dde0e1 !important; }</style>
+    <![endif]-->
+    <style type="text/css">
+        @media only screen and (max-width: 600px) {
+            .aml-label,
+            .aml-value {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            .aml-label {
+                margin-bottom: 4px !important;
+                padding-bottom: 0 !important;
+            }
+            .aml-value {
+                padding-top: 0 !important;
+            }
+        }
+    </style>
+    <center style="width: 100%; background-color: #F7F9FB; padding: 0">
+        <div style="max-width: 600px; background-color: #F7F9FB">
+            <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="600" style="background-color: #F7F9FB; color: #000000; margin: 0; padding: 0; max-width: 600px; width: 100%; font-family: 'Roboto', Arial, Helvetica, sans-serif;">
+                {{> header}}
+                <tr>
+                    <td style="padding: 24px 24px 20px; background-color: #F7F9FB;">
+                        <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%; background-color: #ffffff; border-radius: 16px;">
+                            <tr>
+                                <td style="padding: 6px 6px 20px 6px">
+                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%">
+                                        <tr>
+                                            <td align="center" height="200" bgcolor="#F7F9FB" style="height: 200px; background-color: #F7F9FB; border-radius: 12px; padding: 0; font-size: 0; line-height: 0;">
+                                                <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="center" width="270" style="width: 270px">
+                                                    <tr>
+                                                        <td style="padding: 0; font-size: 0; line-height: 0;">
+                                                            <img src="https://cdn.dv.net/img/emails/aml_refund.png" alt="" width="270" height="200" style="display: block; width: 270px; height: 200px; border: 0;" />
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td height="34" style="height: 34px; font-size: 0; line-height: 0;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="padding: 0 20px">
+                                                <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%">
+                                                    <tr>
+                                                        <td style="padding: 0; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; line-height: 36px; letter-spacing: -0.48px; color: #000000;">
+                                                            {{amlRefund.titlePrefix}}<span style="color: #DD4C1E;">{{usdAmount}}</span>{{amlRefund.titleSuffix}}
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="padding: 8px 0 0; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 24px; color: #6B6D80;">
+                                                            {{amlRefund.messageLine1}}<br />{{amlRefund.messageLine2}}
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="padding: 24px 0 0; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 500; line-height: 20px; color: #6B6D80;">
+                                                            {{amlRefund.infoTitle}}
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="padding: 8px 0 0">
+                                                            <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" bgcolor="#F7F9FB" style="width: 100%; background-color: #F7F9FB; border-radius: 20px;">
+                                                                <tr>
+                                                                    <td style="padding: 4px">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" bgcolor="#FFFFFF" style="width: 100%; background-color: #ffffff; border-radius: 16px;">
+                                                                            <tr>
+                                                                                <td style="padding: 6px 20px 0;">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%; border-bottom: 1px solid #ECF0F5; table-layout: fixed;">
+                                                                                        <tr>
+                                                                                            <td class="aml-label" width="220" valign="middle" style="width: 220px; white-space: nowrap; padding: 12px 0; vertical-align: middle;">
+                                                                                                <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                    <tr>
+                                                                                                        <td width="16" valign="middle" style="width: 16px; padding: 0 8px 0 0; font-size: 0; line-height: 0;">
+                                                                                                            <img src="https://cdn.dv.net/img/icons/paid.png" alt="" width="16" height="16" style="display: block; width: 16px; height: 16px; border: 0;" />
+                                                                                                        </td>
+                                                                                                        <td valign="middle" style="font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 16px; color: #6B6D80;">{{amlRefund.amountLabel}}</td>
+                                                                                                    </tr>
+                                                                                                </table>
+                                                                                            </td>
+                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">{{usdAmount}}</td>
+                                                                                        </tr>
+                                                                                    </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td style="padding: 0 20px;">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%; border-bottom: 1px solid #ECF0F5; table-layout: fixed;">
+                                                                                        <tr>
+                                                                                            <td class="aml-label" width="220" valign="middle" style="width: 220px; white-space: nowrap; padding: 12px 0; vertical-align: middle;">
+                                                                                                <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                    <tr>
+                                                                                                        <td width="16" valign="middle" style="width: 16px; padding: 0 8px 0 0; font-size: 0; line-height: 0;">
+                                                                                                            <img src="https://cdn.dv.net/img/icons/coin.png" alt="" width="16" height="16" style="display: block; width: 16px; height: 16px; border: 0;" />
+                                                                                                        </td>
+                                                                                                        <td valign="middle" style="font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 16px; color: #6B6D80;">{{amlRefund.currencyLabel}}</td>
+                                                                                                    </tr>
+                                                                                                </table>
+                                                                                            </td>
+                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">
+                                                                                                {{tokenSymbol}}<span style="padding-left: 6px; font-size: 12px; line-height: 16px; color: #6B6D80;">{{blockchainName}}</span>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td style="padding: 0 20px;">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%; border-bottom: 1px solid #ECF0F5; table-layout: fixed;">
+                                                                                        <tr>
+                                                                                            <td class="aml-label" width="220" valign="middle" style="width: 220px; white-space: nowrap; padding: 12px 0; vertical-align: middle;">
+                                                                                                <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                    <tr>
+                                                                                                        <td width="16" valign="middle" style="width: 16px; padding: 0 8px 0 0; font-size: 0; line-height: 0;">
+                                                                                                            <img src="https://cdn.dv.net/img/icons/calendar.png" alt="" width="16" height="16" style="display: block; width: 16px; height: 16px; border: 0;" />
+                                                                                                        </td>
+                                                                                                        <td valign="middle" style="font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 16px; color: #6B6D80;">{{amlRefund.dateLabel}}</td>
+                                                                                                    </tr>
+                                                                                                </table>
+                                                                                            </td>
+                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">
+                                                                                                {{paymentDate}}<span style="padding-left: 6px; font-size: 12px; line-height: 16px; color: #6B6D80;">{{timezone}}</span>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td style="padding: 0 20px;">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%; border-bottom: 1px solid #ECF0F5; table-layout: fixed;">
+                                                                                        <tr>
+                                                                                            <td class="aml-label" width="220" valign="middle" style="width: 220px; white-space: nowrap; padding: 12px 0; vertical-align: middle;">
+                                                                                                <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                    <tr>
+                                                                                                        <td width="16" valign="middle" style="width: 16px; padding: 0 8px 0 0; font-size: 0; line-height: 0;">
+                                                                                                            <img src="https://cdn.dv.net/img/icons/document-code.png" alt="" width="16" height="16" style="display: block; width: 16px; height: 16px; border: 0;" />
+                                                                                                        </td>
+                                                                                                        <td valign="middle" style="font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 16px; color: #6B6D80;">{{amlRefund.hashLabel}}</td>
+                                                                                                    </tr>
+                                                                                                </table>
+                                                                                            </td>
+                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 500; line-height: 20px;">
+                                                                                                <a href="{{transactionUrl}}" target="_blank" style="word-break: break-all; overflow-wrap: anywhere; color: #1968E5; text-decoration: none; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 500; line-height: 20px;">{{transactionHash}}</a>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                    </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td style="padding: 0 20px;">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%; border-bottom: 1px solid #ECF0F5; table-layout: fixed;">
+                                                                                        <tr>
+                                                                                            <td class="aml-label" width="220" valign="middle" style="width: 220px; white-space: nowrap; padding: 12px 0; vertical-align: middle;">
+                                                                                                <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                    <tr>
+                                                                                                        <td width="16" valign="middle" style="width: 16px; padding: 0 8px 0 0; font-size: 0; line-height: 0;">
+                                                                                                            <img src="https://cdn.dv.net/img/icons/danger.png" alt="" width="16" height="16" style="display: block; width: 16px; height: 16px; border: 0;" />
+                                                                                                        </td>
+                                                                                                        <td valign="middle" style="font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 16px; color: #6B6D80;">{{amlRefund.reasonLabel}}</td>
+                                                                                                    </tr>
+                                                                                                </table>
+                                                                                            </td>
+                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #DD4C1E;">{{blockReason}}</td>
+                                                                                        </tr>
+                                                                                    </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td style="padding: 0 20px 6px">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%; table-layout: fixed;">
+                                                                                        <tr>
+                                                                                            <td class="aml-label" width="220" valign="middle" style="width: 220px; white-space: nowrap; padding: 12px 0; vertical-align: middle;">
+                                                                                                <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                    <tr>
+                                                                                                        <td width="16" valign="middle" style="width: 16px; padding: 0 8px 0 0; font-size: 0; line-height: 0;">
+                                                                                                            <img src="https://cdn.dv.net/img/icons/money-receive.png" alt="" width="16" height="16" style="display: block; width: 16px; height: 16px; border: 0;" />
+                                                                                                        </td>
+                                                                                                        <td valign="middle" style="font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 16px; color: #6B6D80;">{{amlRefund.statusLabel}}</td>
+                                                                                                    </tr>
+                                                                                                </table>
+                                                                                            </td>
+                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">{{amlRefund.statusValue}}</td>
+                                                                                        </tr>
+                                                                                    </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </table>
+                                                                    </td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="padding: 24px 0 0">
+                                                            <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%">
+                                                                <tr>
+                                                                    <td align="center" bgcolor="#000000" height="40" style="height: 40px; background-color: #000000; border-radius: 12px; font-size: 0; line-height: 40px;">
+                                                                        <a href="{{refundUrl}}" target="_blank" style="display: block; color: #ffffff; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 500; line-height: 40px; text-decoration: none;">
+                                                                            <img src="https://cdn.dv.net/img/icons/currency-exchange.png" alt="" width="16" height="16" style="display: inline-block; vertical-align: middle; width: 16px; height: 16px; border: 0;" />
+                                                                            <span style="display: inline-block; vertical-align: middle; padding-left: 8px; color: #ffffff; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 500; line-height: 16px;">{{amlRefund.refundButton}}</span>
+                                                                        </a>
+                                                                    </td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align="center" style="padding: 12px 0 0; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 400; line-height: 16px; color: #A4A5B1; text-align: center;">
+                                                            {{amlRefund.storageNote}}
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                {{> footer}}
+            </table>
+        </div>
+    </center>
+</body>
+</html>

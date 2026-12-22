@@ -150,5 +150,25 @@
       "critical": "Критический",
       "undefined": "Не определён"
     }
+  },
+  "aml_refund": {
+    "email": {
+      "title": "Заберите средства, заблокированные AML",
+      "subject": "Заберите ваши средства, заблокированные AML"
+    },
+    "title_prefix": "Заберите ваши ",
+    "title_suffix": " заблокированных AML",
+    "message_line_1": "Ваш платёж на {{usdAmount}} в {{tokenSymbol}} ({{blockchainName}}) был заблокирован",
+    "message_line_2": "процедурой AML и ожидает возврата",
+    "info_title": "Информация о платеже",
+    "amount_label": "Сумма",
+    "currency_label": "Валюта",
+    "date_label": "Дата и время",
+    "hash_label": "Хеш транзакции",
+    "reason_label": "Причина блокировки",
+    "status_label": "Статус",
+    "status_value": "Ожидает возврата",
+    "refund_button": "Вернуть платёж",
+    "storage_note": "Средства хранятся {{storageDays}} дней, осталось {{daysLeft}} дня для получения возврата"
   }
 }

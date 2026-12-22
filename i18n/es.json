@@ -150,5 +150,25 @@
       "critical": "Crítico",
       "undefined": "Indefinido"
     }
+  },
+  "aml_refund": {
+    "email": {
+      "title": "Recupere sus fondos bloqueados por AML",
+      "subject": "Recupere sus fondos bloqueados por AML"
+    },
+    "title_prefix": "Recupere sus ",
+    "title_suffix": " bloqueados por AML",
+    "message_line_1": "Su pago de {{usdAmount}} en {{tokenSymbol}} ({{blockchainName}}) fue bloqueado por el procedimiento AML",
+    "message_line_2": "y está pendiente de reembolso",
+    "info_title": "Información del pago",
+    "amount_label": "Importe",
+    "currency_label": "Moneda",
+    "date_label": "Fecha y hora",
+    "hash_label": "Hash de la transacción",
+    "reason_label": "Motivo del bloqueo",
+    "status_label": "Estado",
+    "status_value": "Pendiente de reembolso",
+    "refund_button": "Reembolsar el pago",
+    "storage_note": "Los fondos se conservan {{storageDays}} días, quedan {{daysLeft}} días para solicitar el reembolso"
   }
 }

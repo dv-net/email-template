@@ -1,0 +1,7 @@
+{
+  "name": "email-template",
+  "type": "module",
+  "scripts": {
+    "preview": "node scripts/preview.mjs"
+  }
+}

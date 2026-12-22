@@ -150,5 +150,25 @@
       "critical": "Critical",
       "undefined": "Undefined"
     }
+  },
+  "aml_refund": {
+    "email": {
+      "title": "Claim your AML-blocked funds",
+      "subject": "Claim your AML-blocked funds"
+    },
+    "title_prefix": "Claim your ",
+    "title_suffix": " blocked by AML",
+    "message_line_1": "Your {{usdAmount}} payment in {{tokenSymbol}} ({{blockchainName}}) was blocked by an AML check",
+    "message_line_2": "and is waiting for a refund",
+    "info_title": "Payment details",
+    "amount_label": "Amount",
+    "currency_label": "Currency",
+    "date_label": "Date and time",
+    "hash_label": "Transaction hash",
+    "reason_label": "Block reason",
+    "status_label": "Status",
+    "status_value": "Awaiting refund",
+    "refund_button": "Refund payment",
+    "storage_note": "Funds are held for {{storageDays}} days, {{daysLeft}} days left to request a refund"
   }
 }
