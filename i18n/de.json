@@ -168,6 +168,7 @@
     "status_label": "Status",
     "status_value": "Wartet auf Rückerstattung",
     "refund_button": "Zahlung zurückerstatten",
+    "payment_form_note": "Um eine Rückerstattung anzufordern, öffnen Sie das Zahlungsformular, über das Sie bezahlt haben",
     "storage_note": "Die Mittel werden {{storageDays}} Tage aufbewahrt, noch {{daysLeft}} Tage für die Rückerstattung"
   }
 }

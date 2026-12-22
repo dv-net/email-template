@@ -30,7 +30,8 @@ Do not rebuild the header or footer, and do not change them unless asked.
 - Letter image: `https://cdn.dv.net/img/emails/<name>.png`
 - Icons: `https://cdn.dv.net/img/icons/<icon>.png`
 - On `img`, set `width`, `height`, `display: block`, `border: 0`
-- Long unbroken values: `table-layout: fixed`, `word-break: break-all`, `overflow-wrap: anywhere`
+- Text wrapping: wrap the whole word first. Break a word only if it does not fit. Use `overflow-wrap: anywhere`. Do not use `word-break: break-all`
+- Long unbroken values: `table-layout: fixed`, `overflow-wrap: anywhere`
 - Do not use flex, grid, external CSS, or JS
 
 ## Copy

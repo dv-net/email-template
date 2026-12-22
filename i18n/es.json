@@ -168,6 +168,7 @@
     "status_label": "Estado",
     "status_value": "Pendiente de reembolso",
     "refund_button": "Reembolsar el pago",
+    "payment_form_note": "Para solicitar el reembolso, abra el formulario de pago en el que realizó el pago",
     "storage_note": "Los fondos se conservan {{storageDays}} días, quedan {{daysLeft}} días para solicitar el reembolso"
   }
 }

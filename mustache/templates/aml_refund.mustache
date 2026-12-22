@@ -83,7 +83,7 @@
                                                                                                     </tr>
                                                                                                 </table>
                                                                                             </td>
-                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">{{usdAmount}}</td>
+                                                                                            <td class="aml-value" valign="middle" style="overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">{{usdAmount}}</td>
                                                                                         </tr>
                                                                                     </table>
                                                                                 </td>
@@ -102,7 +102,7 @@
                                                                                                     </tr>
                                                                                                 </table>
                                                                                             </td>
-                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">
+                                                                                            <td class="aml-value" valign="middle" style="overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">
                                                                                                 {{tokenSymbol}}<span style="padding-left: 6px; font-size: 12px; line-height: 16px; color: #6B6D80;">{{blockchainName}}</span>
                                                                                             </td>
                                                                                         </tr>
@@ -123,7 +123,7 @@
                                                                                                     </tr>
                                                                                                 </table>
                                                                                             </td>
-                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">
+                                                                                            <td class="aml-value" valign="middle" style="overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">
                                                                                                 {{paymentDate}}<span style="padding-left: 6px; font-size: 12px; line-height: 16px; color: #6B6D80;">{{timezone}}</span>
                                                                                             </td>
                                                                                         </tr>
@@ -144,8 +144,8 @@
                                                                                                     </tr>
                                                                                                 </table>
                                                                                             </td>
-                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 500; line-height: 20px;">
-                                                                                                <a href="{{transactionUrl}}" target="_blank" style="word-break: break-all; overflow-wrap: anywhere; color: #1968E5; text-decoration: none; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 500; line-height: 20px;">{{transactionHash}}</a>
+                                                                                            <td class="aml-value" valign="middle" style="overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 500; line-height: 20px;">
+                                                                                                <a href="https://chainapi.org/{{transactionHash}}" target="_blank" style="overflow-wrap: anywhere; color: #1968E5; text-decoration: none; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 500; line-height: 20px;">{{transactionHash}}</a>
                                                                                             </td>
                                                                                         </tr>
                                                                                     </table>
@@ -165,7 +165,7 @@
                                                                                                     </tr>
                                                                                                 </table>
                                                                                             </td>
-                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #DD4C1E;">{{blockReason}}</td>
+                                                                                            <td class="aml-value" valign="middle" style="overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #DD4C1E;">{{blockReason}}</td>
                                                                                         </tr>
                                                                                     </table>
                                                                                 </td>
@@ -184,7 +184,7 @@
                                                                                                     </tr>
                                                                                                 </table>
                                                                                             </td>
-                                                                                            <td class="aml-value" valign="middle" style="word-break: break-all; overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">{{amlRefund.statusValue}}</td>
+                                                                                            <td class="aml-value" valign="middle" style="overflow-wrap: anywhere;padding: 12px 0; vertical-align: middle; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 20px; color: #303345;">{{amlRefund.statusValue}}</td>
                                                                                         </tr>
                                                                                     </table>
                                                                                 </td>
@@ -195,6 +195,7 @@
                                                             </table>
                                                         </td>
                                                     </tr>
+                                                    {{#refundUrl}}
                                                     <tr>
                                                         <td style="padding: 24px 0 0">
                                                             <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%">
@@ -209,8 +210,16 @@
                                                             </table>
                                                         </td>
                                                     </tr>
+                                                    {{/refundUrl}}
+                                                    {{^refundUrl}}
                                                     <tr>
-                                                        <td align="center" style="padding: 12px 0 0; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 400; line-height: 16px; color: #A4A5B1; text-align: center; word-break: break-all; overflow-wrap: anywhere;">
+                                                        <td style="padding: 24px 0 0; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: -0.32px; color: #6B6D80; overflow-wrap: anywhere;">
+                                                            {{amlRefund.paymentFormNote}}
+                                                        </td>
+                                                    </tr>
+                                                    {{/refundUrl}}
+                                                    <tr>
+                                                        <td align="center" style="padding: 12px 0 0; font-family: 'Roboto', Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 400; line-height: 16px; color: #A4A5B1; text-align: center; overflow-wrap: anywhere;">
                                                             {{amlRefund.storageNote}}
                                                         </td>
                                                     </tr>

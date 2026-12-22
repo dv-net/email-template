@@ -168,6 +168,7 @@
     "status_label": "Status",
     "status_value": "Awaiting refund",
     "refund_button": "Refund payment",
+    "payment_form_note": "To request a refund, open the payment form where you made the payment",
     "storage_note": "Funds are held for {{storageDays}} days, {{daysLeft}} days left to request a refund"
   }
 }
