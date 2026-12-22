@@ -14,11 +14,12 @@ Do not change backend logic. This repository only ships `mustache/` and `i18n/`.
 ## Letter frame
 
 1. `{{> head}}`
-2. `body` and outer table, width `600`, background `#F7F9FB`
-3. `{{> header}}`
+2. `body` and a full-width outer table, background `#F7F9FB`
+3. Inner table, width `600`, with `{{> header}}`, the letter body, and `{{> footer}}`
 4. Body wrapper: `padding: 24px 24px 60px; background-color: #F7F9FB;`
 5. White content card
-6. `{{> footer}}`
+
+Header, body, and footer stay inside the `600` column. The `#F7F9FB` background fills the rest of the window.
 
 Do not rebuild the header or footer, and do not change them unless asked.
 

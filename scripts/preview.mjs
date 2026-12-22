@@ -194,11 +194,6 @@ function render(template, data) {
   return renderMustache(renderMustache(expanded, data, true), data, true);
 }
 
-function withPreviewPageBackground(html) {
-  const style = "<style>body, body > center { background: #fff !important; background-color: #fff !important; }</style>";
-  return html.includes("</body>") ? html.replace("</body>", `${style}</body>`) : `${html}${style}`;
-}
-
 function previewData(slug, locale) {
   const copy = readJson(join(i18nDir, `${locale}.json`));
   const data = camelize(copy);
@@ -615,7 +610,7 @@ const server = createServer((req, res) => {
     if (raw === "raw" && parts.length === 3) {
       const { data } = previewData(slug, locale);
       const template = readFileSync(join(templatesDir, `${slug}.mustache`), "utf8");
-      send(res, 200, withPreviewPageBackground(render(template, data)), "text/html");
+      send(res, 200, render(template, data), "text/html");
       return;
     }
     if (parts.length === 2) {
